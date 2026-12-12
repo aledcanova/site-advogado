@@ -8,6 +8,7 @@
 <meta property="og:title" content="Dr. Alexandre Dickel Canova · Advogado · OAB/RS 127.163">
 <meta property="og:description" content="Mestre (LL.M.) em Resolução de Disputas pela Pepperdine University, especialista em Direito Notarial e Registral e bacharel em Direito pela PUCRS.">
 <meta property="og:type" content="profile">
+<meta property="og:image" content="assets/alexandre-dickel-canova.jpg">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#0d2338">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -60,9 +61,16 @@ a{color:var(--brand);text-underline-offset:3px;text-decoration-color:var(--gold)
 .sig{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;color:var(--band-ink-2);font-size:.98rem;padding-top:16px;border-top:1px solid var(--band-line)}
 .sig b{color:#fff;font-weight:600;letter-spacing:.02em}
 .sig i{width:4px;height:4px;border-radius:50%;background:var(--gold);display:inline-block}
-.seal{flex:0 0 auto;width:150px;color:var(--gold)}
-.seal svg{width:100%;height:auto;display:block}
-@media (max-width:640px){.seal{display:none}.band .wrap{padding-block:40px 88px}}
+.band .wrap{flex-wrap:wrap-reverse}
+.band-text{flex:1 1 300px}
+.portrait{position:relative;flex:0 0 auto;width:210px;margin:0 18px 18px 0}
+.portrait::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--gold);border-radius:6px;opacity:.75}
+.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;box-shadow:0 24px 50px -18px rgba(0,0,0,.75)}
+.portrait::after{content:"";position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 -60px 60px -40px rgba(13,35,56,.55);pointer-events:none}
+.portrait .badge{position:absolute;z-index:1;left:-20px;bottom:26px;width:54px;height:54px;border-radius:50%;background:var(--band);border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);box-shadow:0 8px 20px -6px rgba(0,0,0,.6)}
+.portrait .badge svg{width:26px;height:26px}
+@media (max-width:640px){.band .wrap{padding-block:36px 88px;gap:30px}.portrait{width:150px;margin-left:20px}.portrait .badge{width:44px;height:44px;left:-18px;bottom:18px}.portrait .badge svg{width:21px;height:21px}}
+@media print{.portrait{width:140px}}
 
 /* Credenciais */
 .creds{list-style:none;margin:-60px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;position:relative}
@@ -151,23 +159,10 @@ footer.foot{border-top:1px solid var(--line);padding-block:20px 28px;color:var(-
       <h1>Dr. Alexandre Dickel Canova</h1>
       <p class="sig"><span>Advogado</span><i aria-hidden="true"></i><b>OAB/RS 127.163</b><i aria-hidden="true"></i><span>Atendimento online</span></p>
     </div>
-    <div class="seal" aria-hidden="true">
-      <svg viewBox="0 0 260 260" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="130" cy="130" r="124" stroke-width="1.4" opacity=".5"/>
-        <circle cx="130" cy="130" r="110" stroke-width="1" opacity=".35" stroke-dasharray="2 6"/>
-        <g stroke-width="3">
-          <circle cx="130" cy="58" r="5"/>
-          <path d="M130 63v118"/>
-          <path d="M64 84c22-6 44-9 66-9s44 3 66 9"/>
-          <path d="M70 84 50 136M70 84l20 52"/>
-          <path d="M44 136h52a26 14 0 0 1-52 0Z"/>
-          <path d="M190 84l-20 52M190 84l20 52"/>
-          <path d="M164 136h52a26 14 0 0 1-52 0Z"/>
-          <path d="M112 181h36M100 194h60"/>
-          <path d="M104 194c4-8 12-13 26-13s22 5 26 13"/>
-        </g>
-      </svg>
-    </div>
+    <figure class="portrait">
+      <img src="assets/alexandre-dickel-canova.jpg" alt="Retrato do Dr. Alexandre Dickel Canova" width="512" height="640">
+      <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M8 20h8M5 7c2.3-.7 4.7-1 7-1s4.7.3 7 1"/><path d="M6 7 3.5 13h5zM18 7l-2.5 6h5z"/><path d="M3.5 13a2.5 1.4 0 0 0 5 0M15.5 13a2.5 1.4 0 0 0 5 0"/></svg></span>
+    </figure>
   </div>
 </header>
 
@@ -277,6 +272,10 @@ footer.foot{border-top:1px solid var(--line);padding-block:20px 28px;color:var(-
         <li><a href="https://wa.me/5555936186722?text=Ol%C3%A1%2C%20Doutor%20Alexandre.%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20um%20caso." target="_blank" rel="noopener">
           <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.6a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.6Z"/></svg></span>
           <span class="t"><span class="l">WhatsApp</span><span class="v">(55) 93618-6722</span></span>
+        </a></li>
+        <li><a href="https://wa.me/5551936199635?text=Ol%C3%A1%2C%20Doutor%20Alexandre.%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20um%20caso." target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.6a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.6Z"/></svg></span>
+          <span class="t"><span class="l">WhatsApp · segundo número</span><span class="v">(51) 93619-9635</span></span>
         </a></li>
       </ul>
     </section>
