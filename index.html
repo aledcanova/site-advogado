@@ -515,7 +515,16 @@ footer a{color:#c8d4e0}
   var mb = document.querySelector(".menu-btn"), mn = document.getElementById("menu-movel");
   function closeMenu(){ mn.hidden = true; mb.setAttribute("aria-expanded","false"); mb.setAttribute("aria-label","Abrir menu"); }
   mb.addEventListener("click", function(){ var open = mn.hidden; mn.hidden = !open; mb.setAttribute("aria-expanded", String(open)); mb.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu"); });
-  mn.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", closeMenu); });
+  mn.querySelectorAll("a").forEach(function(a){
+    a.addEventListener("click", function(e){
+      var h = a.getAttribute("href");
+      closeMenu();
+      if(h.charAt(0) === "#"){
+        var t = document.querySelector(h);
+        if(t){ e.preventDefault(); history.pushState(null, "", h); requestAnimationFrame(function(){ t.scrollIntoView({behavior:"smooth", block:"start"}); }); }
+      }
+    });
+  });
 
   var send = document.getElementById("enviar");
   var frase = document.getElementById("frase");
